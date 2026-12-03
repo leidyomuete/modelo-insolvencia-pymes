@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Si usa este software, por favor cítelo así."
+title: "Modelo predictivo de riesgo de insolvencia para Pymes manufactureras y comerciales"
+type: software
+authors:
+  - family-names: "Muete Garzón"
+    given-names: "Leidy Briggitte"
+    affiliation: "Universidad Externado de Colombia"
+version: "1.0.0"
+date-released: "2026-12-03"
+license: MIT
+repository-code: "https://github.com/leidyomuete/modelo-insolvencia-pymes"
+keywords:
+  - insolvencia empresarial
+  - Random Forest
+  - SMOTE
+  - Pymes
