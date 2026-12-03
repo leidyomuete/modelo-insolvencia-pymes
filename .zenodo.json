@@ -1,0 +1,22 @@
+{
+  "title": "Modelo predictivo de riesgo de insolvencia para Pymes manufactureras y comerciales",
+  "upload_type": "software",
+  "description": "Aplicación en Python que construye y evalúa un modelo predictivo (Random Forest con SMOTE, contrastado con regresión logística) para identificar de manera temprana el riesgo de insolvencia en Pymes colombianas de los sectores manufacturero y comercial, con estados financieros del SIIS de la Superintendencia de Sociedades (2016–2025) y variables macroeconómicas del Banco de la República. Incluye cuaderno de Google Colab, calificación de empresas nuevas y tablero web con simulador de escenarios. Desarrollada como trabajo de grado de la Maestría en Analítica de Datos para Contabilidad y Auditoría, Universidad Externado de Colombia.",
+  "creators": [
+    {
+      "name": "Muete Garzón, Leidy Briggitte",
+      "affiliation": "Universidad Externado de Colombia"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Saucedo Meza, Gabriela María",
+      "affiliation": "Universidad Externado de Colombia",
+      "type": "Supervisor"
+    }
+  ],
+  "keywords": ["insolvencia empresarial", "riesgo financiero", "alerta temprana", "Random Forest", "SMOTE", "aprendizaje automático", "Pymes", "Colombia"],
+  "license": "MIT",
+  "language": "spa",
+  "version": "1.0.0"
+}
